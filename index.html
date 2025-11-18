@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Letícia</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <link rel="stylesheet" href="./src/css/style.css">
+</head>
+<body>
+
+    <div class="glass-container">
+
+        <header class="flex justify-between items-center pb-4 border-b border-gray-200">
+            <h1 class="text-2xl font-bold text-gray-700">Portfólio<span class="text-[#0072FF]">.</span></h1>
+            <nav class="nav-links space-x-6 text-lg">
+                <a data-page="home" class="nav-link active">Home</a>
+                <a data-page="about" class="nav-link">Sobre Mim</a>
+                <a data-page="projects" class="nav-link">Projetos</a>
+            </nav>
+        </header>
+
+        <section id="home" class="content-section active">
+            <div class="profile-section flex items-center gap-2 pt-8">
+
+                <div class="profile-img-container shadow-xl">
+                    <img src="./src/imagens/profile.png"
+                    alt="Foto de Perfil" class="profile-img">
+                </div>
+
+                <div class="flex-1">
+                    <h2 class="text-5xl font-extrabold text-[#004e92] leading-tight mb-2">Letícia Belmonte</h2>
+                    <h3 class="text-2xl font-semibold text-[#0072FF] mb-6">Web Developer</h3>
+                    <p class="text-gray-600 mb-8 max-w-lg">
+                        Olá! Sou uma desenvolvedora focada em criar interfaces modernas, intuitivas e de alto desempenho.
+                    </p>
+
+                    <div class="flex items-center space-x-4">
+                        <a href="https://drive.google.com/file/d/1x8IAGS8lB40jhbduDsWWPjTqEnHSCuDy/view?usp=sharing" target="_blank" rel="noopener"  class="primary-button">
+                            <i data-lucide="download" class="w-5 h-5"></i>
+                            Visualizar CV
+                        </a>
+                        <a href="https://www.linkedin.com/in/let%C3%ADciabelmonte?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" rel="noopener noreferrer" class="text-gray-500 hover:text-[#0072FF] transition"><i data-lucide="linkedin" class="w-6 h-6"></i></a>
+                        <a href="https://github.com/Lehbelmonte" target="_blank" rel="noopener noreferrer" class="text-gray-500 hover:text-[#0072FF] transition"><i data-lucide="github" class="w-6 h-6"></i></a>
+                        <a href="mailto:lb830290@gmail.com" class="text-gray-500 hover:text-[#0072FF] transition"><i data-lucide="mail" class="w-6 h-6"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="about" class="content-section">
+            <h2 class="text-4xl font-extrabold text-[#004e92] mb-6 border-b pb-2 border-gray-200">Sobre Mim</h2>
+
+            <div class="space-y-6 text-gray-700 max-w-4xl">
+                <p>Olá! 
+Meu nome é Letícia Belmonte, seja bem-vindo(a)! 
+Sou estudante de Análise e Desenvolvimento de Sistemas e apaixonada por tecnologia. Atualmente, estou no quarto período da faculdade e também me especializando em desenvolvimento web full stack, com foco em HTML, CSS e JavaScript. Tenho experiência prática no desenvolvimento de interfaces web, trabalhando com TypeScript em projetos voluntários e criando soluções interativas e responsivas. Além disso, já atuei na área administrativa logística, onde desenvolvi habilidades de suporte como atendimento ao cliente interno e externo, rotinas de pagamentos (controle de faturamento, lançamentos de notas), organização de arquivos dentre outros. Estou sempre em busca de aprendizado e novos desafios. Meu objetivo é aprimorar meus conhecimentos e habilidades, contribuir para projetos inovadores que facilitem o dia a dia das pessoas e construir minha carreira em tecnologia que é minha paixão.</p>
+
+                <h3 class="text-2xl font-semibold text-[#0072FF] mt-8 mb-4">Minhas Habilidades</h3>
+
+                <div class="flex flex-wrap gap-3">
+                    <span class="tag-skill">HTML</span>
+                    <span class="tag-skill">CSS</span>
+                    <span class="tag-skill">JavaScript</span>
+                    <span class="tag-skill">React.js</span>
+                    <span class="tag-skill">TypeScript</span>
+                    <span class="tag-skill">Tailwind CSS</span>
+                    <span class="tag-skill">Git e Github</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="content-section">
+            <h2 class="text-4xl font-extrabold text-[#004e92] mb-6 border-b pb-2 border-gray-200">Meus Projetos</h2>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <div class="project-card">
+                    <h3 class="project-title">Cartão-perfil</h3>
+                    <p class="project-desc">Um cartão de perfil desenvolvido em HTML e CSS para treinar conceitos de layout, tipografia e organização visual.</p>
+                    <div class="project-tech">
+                        <span>HTML</span><span>CSS</span>
+                        <a href="https://lehbelmonte.github.io/cartao-perfil/" target="_blank" rel="noopener noreferrer">Ver Projeto →</a>
+                    </div>
+                </div>
+
+                 <div class="project-card">
+                    <h3 class="project-title">Carrossel Interativo</h3>
+                    <p class="project-desc">Projeto de um carrossel de fotos interativo, criado com foco em uma navegação simples e fluida. As imagens podem ser alternadas de forma dinâmica, trazendo uma experiência visual agradável e moderna.</p>
+                    <div class="project-tech">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        <a href="https://lehbelmonte.github.io/projeto-hod-szpc/" target="_blank" rel="noopener noreferrer">Ver Projeto →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h3 class="project-title">Reutilize+</h3>
+                    <p class="project-desc">protótipo de um aplicativo criado para facilitar a doação e reutilização de objetos dentro de uma comunidade.</p>
+                    <div class="project-tech">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        <a href="https://lehbelmonte.github.io/Reutilize-/" target="_blank" rel="noopener noreferrer">Ver Projeto →</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
+
